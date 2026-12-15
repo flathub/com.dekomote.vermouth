@@ -113,5 +113,5 @@ modules:
     sources:
       - type: git
         url: https://github.com/dekomote/vermouth.git
-        tag: v2.10.0
-        commit: 7aecdaaf9409f616c31c9b9d8d12bce76eee7cfc
+        tag: v2.11.0
+        commit: 2928a88e929cd319fd0eb7c06dbaa24c7ece9c65
